@@ -25,11 +25,11 @@ git init
 git add .
 git commit -m "Complete Yuva Intern Week 4 refactoring"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/yuva-week4-inventory-refactoring.git
+git remote add origin https://github.com/neeraj-java/yuva-week4-inventory-refactoring.git
 git push -u origin main
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username.
+
 
 ## Note
 The project is a standalone Week 4 implementation based on the Week 3 inventory project structure. Run `mvn test` locally and use the actual Maven test summary as evidence. No benchmark figures are claimed because no before/after benchmark was run.
